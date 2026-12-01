@@ -1,7 +1,7 @@
 [package]
 name = "rustdesk"
 version = "1.5.3"
-authors = ["rustdesk <info@rustdesk.com>"]
+authors = ["İyiHost İnternet Hizmetleri <mehmet@iyi-host.net>"]
 edition = "2021"
 build= "build.rs"
 description = "İyiHost Uzak Destek"
